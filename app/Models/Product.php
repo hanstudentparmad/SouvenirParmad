@@ -51,4 +51,15 @@ class Product extends Model
     {
         return $this->stock <= 0;
     }
+
+    protected $fillable = [
+    'name',
+    'slug',
+    'category',
+    'price',
+    'stock',
+    'description',
+    'is_featured',
+];
+
 }
